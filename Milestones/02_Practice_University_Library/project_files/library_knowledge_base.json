@@ -1,0 +1,62 @@
+[
+  {
+    "article_id": "LIB01",
+    "title": "Standard borrowing",
+    "content": "Undergraduate students may borrow six standard books at a time for 14 calendar days. Books must be returned to the circulation desk or the automated return station by the due date. Borrowers can review active loans through their library account. Reference books and rare materials have separate access rules and cannot be borrowed under this policy."
+  },
+  {
+    "article_id": "LIB02",
+    "title": "Renewals",
+    "content": "Standard book loans can be renewed twice for an additional 14 days per renewal if no other reader has reserved the title. Renewals are available through the online catalogue before the original due date. Overdue items cannot be renewed until the account is cleared. The renewed due date is displayed in the borrower account."
+  },
+  {
+    "article_id": "LIB03",
+    "title": "Reservations",
+    "content": "Students can reserve a checked-out book through the online catalogue using their university credentials. When the title becomes available, the library sends a notification to the registered email address. Reserved items are held at the circulation desk for three working days. After this period, the item is released to the next reader."
+  },
+  {
+    "article_id": "LIB04",
+    "title": "Digital library access",
+    "content": "Registered students can access subscribed journals and electronic books using their university account. Off-campus readers must sign in through the library proxy service. Users should not distribute downloaded articles or share account credentials. Access problems can be reported to the digital resources desk with the journal title and error message."
+  },
+  {
+    "article_id": "LIB05",
+    "title": "Study room booking",
+    "content": "Group study rooms may be booked for up to two hours per day by a registered student. Bookings must be made through the room reservation portal. Groups should arrive within 15 minutes of the reserved start time or the booking may be released. Food and loud music are not permitted inside study rooms."
+  },
+  {
+    "article_id": "LIB06",
+    "title": "Overdue returns",
+    "content": "A standard overdue book attracts a late fee of five rupees per calendar day. Borrowing privileges may be suspended until overdue items are returned and outstanding fees are settled. Readers can check balances at the circulation desk or in their library account. Report lost books promptly to prevent further delays in resolving the loan."
+  },
+  {
+    "article_id": "LIB07",
+    "title": "Lost or damaged books",
+    "content": "Readers must notify the circulation desk if a borrowed book is lost or damaged. The library may request a replacement copy of the same edition or payment of the assessed replacement cost. Normal wear is not treated as damage. The librarian reviews the condition and confirms the amount before the account is cleared."
+  },
+  {
+    "article_id": "LIB08",
+    "title": "Library membership",
+    "content": "Currently enrolled students activate library membership using their university identification card. New members must verify their contact details at the circulation desk. Membership remains active during the enrolled academic period. Visitors must obtain a temporary reading pass and cannot borrow materials unless a separate agreement applies."
+  },
+  {
+    "article_id": "LIB09",
+    "title": "Printing and scanning",
+    "content": "Self-service printing is available near the computer area. Black and white printing costs two rupees per page, and colour printing costs ten rupees per page. Scanning to a personal email account is available at no charge. Users must comply with copyright restrictions when reproducing books and journals."
+  },
+  {
+    "article_id": "LIB10",
+    "title": "Reference collections",
+    "content": "Reference books, archival materials and rare editions must be consulted inside designated reading areas. Readers can request assistance from the reference librarian to locate materials. Some archival items require an appointment before access. Photography or scanning of restricted material requires staff permission."
+  },
+  {
+    "article_id": "LIB11",
+    "title": "Research assistance",
+    "content": "Students can schedule a 30-minute research consultation with a subject librarian. Consultations cover catalogue searches, journal databases and basic citation guidance. Students should share their research topic when requesting an appointment. Librarians help identify suitable sources but do not complete assignments on behalf of students."
+  },
+  {
+    "article_id": "LIB12",
+    "title": "Opening hours",
+    "content": "The central library is open from 8 AM to 8 PM on weekdays and from 9 AM to 5 PM on Saturdays. It is closed on Sundays and notified university holidays. Extended reading hours may be announced during examination periods. The library noticeboard lists any temporary changes to the schedule."
+  }
+]
