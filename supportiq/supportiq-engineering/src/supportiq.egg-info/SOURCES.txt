@@ -1,0 +1,10 @@
+pyproject.toml
+src/supportiq/__init__.py
+src/supportiq.egg-info/PKG-INFO
+src/supportiq.egg-info/SOURCES.txt
+src/supportiq.egg-info/dependency_links.txt
+src/supportiq.egg-info/requires.txt
+src/supportiq.egg-info/top_level.txt
+src/supportiq/tickets/__init__.py
+src/supportiq/tickets/errors.py
+src/supportiq/tickets/loader.py

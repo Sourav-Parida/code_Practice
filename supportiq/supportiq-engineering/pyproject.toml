@@ -1,0 +1,22 @@
+[project]
+name = "supportiq"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[too.ruff]
+line-length = 88
+
+[project.optional-dependencies]
+dev = ["pytest","ruff","mypy","pip-audit"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,4 @@
+ticket id,Descr,Status
+tkt-101,Payment dedecuted but order not not confirmed,high
+tkt-102,Delivery delayed,in_progress,medium
+tkt-103,Unable to reset password,low

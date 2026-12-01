@@ -1,0 +1,4 @@
+﻿ticket id,Customer id,Description,Status,created at
+tkt-101,cust-501,Payment dedecuted but order not not confirmed,Open,high,12:00
+tkt-102,cust-502,Delivery delayed,in_progress,medium,11:00
+tkt-103,cust-502,Unable to reset password,open,low,10:12
