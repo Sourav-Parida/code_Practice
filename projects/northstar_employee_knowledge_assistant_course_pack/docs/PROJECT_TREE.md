@@ -16,6 +16,9 @@ northstar_employee_knowledge_assistant/
 │   ├── memory/                 # conversation-scoped history
 │   └── services/               # application orchestration
 └── tests/
+
+
+
 ```
 
 Starter source modules intentionally contain TODOs rather than a completed solution.

@@ -7,7 +7,7 @@ load_dotenv()
 
 @dataclass
 class Settings:
-    chat_model: str = field(default_factory=lambda: os.getenv('CHAT_MODEL', 'gemini-2.5-flash'))
+    chat_model: str = field(default_factory=lambda: os.getenv('CHAT_MODEL', 'gemini-3.5-flash-lite'))
     embedding_model: str = field(default_factory=lambda: os.getenv('EMBEDDING_MODEL', 'models/gemini-embedding-001'))
     vector_store: str = field(default_factory=lambda: os.getenv('VECTOR_STORE', 'chroma'))
     chroma_directory: str = field(default_factory=lambda: os.getenv('CHROMA_DIRECTORY', './.chroma'))
